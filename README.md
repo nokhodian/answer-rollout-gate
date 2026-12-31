@@ -82,7 +82,7 @@ No real model answers, no customer data and no live model call are used anywhere
 
 ## Limits
 
-- The gold labels are the author's, not a human panel. Agreement with real labels is not measured here.
+- The gold labels are synthetic, set by the generator script, not by a human panel. Agreement with real labels is not measured here.
 - The gate compares two extractors on stored answers. It does not measure production traffic, latency, cost or any effect on users.
 - The extractor family is small: exact surface forms only. It does not do coreference, sentiment, negation or disambiguation. v2 still matches "Nova Scotia" as Nova, which is a known false positive that this gate reports as an error, not one it fixes.
 - Per-brand evidence needs at least 10 prompts by default. Brands with rarer mentions keep the gate in **hold**. That is deliberate, but it means a small catalog is needed for a promotion.
